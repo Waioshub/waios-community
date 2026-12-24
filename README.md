@@ -27,4 +27,9 @@ python3 -m unittest discover -s experiments
 
 ## Project status
 
-Private preparation repository. Public licensing and contribution terms are pending. The original WAIOS core remains separate. Autonomous evolution, commercial integrations and financial infrastructure are research and development goals, not claims of production readiness or guaranteed returns.
+Community research repository. Code is licensed under [Apache 2.0](LICENSE). The original WAIOS core remains separate. Autonomous evolution, commercial integrations and financial infrastructure are research and development goals, not claims of production readiness or guaranteed returns.
+
+## Ecosystem
+
+- [SDK](https://github.com/Waioshub/waios-sdk): observation event interfaces.
+- [Research](https://github.com/Waioshub/waios-research): reproducible evaluation experiments.
