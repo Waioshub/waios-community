@@ -33,3 +33,13 @@ Community research repository. Code is licensed under [Apache 2.0](LICENSE). The
 
 - [SDK](https://github.com/Waioshub/waios-sdk): observation event interfaces.
 - [Research](https://github.com/Waioshub/waios-research): reproducible evaluation experiments.
+
+## Join the development
+
+WAIOS welcomes developers, researchers and engineers worldwide. Start with an open engineering challenge, reproduce the problem, and propose a tested improvement.
+
+- [Community challenges](https://github.com/Waioshub/waios-community/issues)
+- [SDK challenges](https://github.com/Waioshub/waios-sdk/issues)
+- [Research challenges](https://github.com/Waioshub/waios-research/issues)
+
+Contributions are voluntary under Apache 2.0; no compensation, equity or financial returns are promised. Commercial services and the private core are separate from these public repositories.
